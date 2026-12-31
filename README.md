@@ -22,7 +22,7 @@ A job-search engine I designed and operate. Every morning it reads employers' ow
 | **Size** | 13,765 lines of Python in the live engine (12,517 in the public copy). I didn't hand-type them. I decided what each part does, reviewed it, and verified it by running it. |
 
 <!-- careeros:start -->
-Public copy, run by GitHub every day. Last run Dec 29, 2026: 17,928 listings from 374 job boards · 960 checks passing · [run log](https://github.com/javierxelias-svg/careeros-public/actions/runs/52589932024)
+Public copy, run by GitHub every day. Last run Dec 31, 2026: 17,927 listings from 375 job boards · 960 checks passing · [run log](https://github.com/javierxelias-svg/careeros-public/actions/runs/53019633614)
 <!-- careeros:end -->
 
 ### How I build
